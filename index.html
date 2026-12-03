@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DR Web — сайты на заказ</title>
+<meta name="description" content="Делаю одностраничные сайты, лендинги и сайты-визитки под ключ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="cursor" aria-hidden="true"></div>
+
+<header class="top">
+  <a href="#hero" class="logo">DR Web</a>
+  <nav>
+    <a href="#services">Что делаю</a>
+    <a href="#process">Как работаю</a>
+    <a href="#contact" class="pill">Написать</a>
+  </nav>
+</header>
+
+<main>
+  <section id="hero" class="hero">
+    <h1 class="split" aria-label="Делаю сайты, которые приносят заявки">
+      <span>Делаю сайты,</span>
+      <span>которые приносят</span>
+      <span>заявки</span>
+    </h1>
+    <p class="lead">Веб-разработчик. Беру проекты под ключ: от идеи и дизайна до запуска на вашем домене. Работаю один, поэтому отвечаю быстро и без посредников.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn magnetic"><span>Обсудить проект</span></a>
+      <span class="status"><i></i>Беру заказы на декабрь</span>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Лендинги</span><span>Сайты-визитки</span><span>Интернет-магазины</span><span>Адаптивная вёрстка</span><span>Анимации</span><span>Быстрая загрузка</span>
+      <span>Лендинги</span><span>Сайты-визитки</span><span>Интернет-магазины</span><span>Адаптивная вёрстка</span><span>Анимации</span><span>Быстрая загрузка</span>
+    </div>
+  </div>
+
+  <section id="services" class="block">
+    <h2>Что я делаю</h2>
+    <div class="acc">
+      <button class="acc-item open">
+        <div class="acc-head"><b>Лендинг</b><em>от 25 000 ₽</em><i></i></div>
+        <div class="acc-body"><p>Одна страница, которая объясняет, чем вы полезны, и ведёт к заявке. Дизайн, вёрстка, форма обратной связи, подключение аналитики.</p></div>
+      </button>
+      <button class="acc-item">
+        <div class="acc-head"><b>Сайт-визитка</b><em>от 15 000 ₽</em><i></i></div>
+        <div class="acc-body"><p>Коротко о вас, ваши услуги и контакты. Подойдёт мастерам, специалистам и небольшим компаниям.</p></div>
+      </button>
+      <button class="acc-item">
+        <div class="acc-head"><b>Многостраничный сайт</b><em>от 50 000 ₽</em><i></i></div>
+        <div class="acc-body"><p>Каталог, блог, разделы услуг. Удобная структура и простое управление контентом.</p></div>
+      </button>
+      <button class="acc-item">
+        <div class="acc-head"><b>Доработка и поддержка</b><em>от 3 000 ₽</em><i></i></div>
+        <div class="acc-body"><p>Починю, ускорю или обновлю уже существующий сайт. Могу взять его на постоянную поддержку.</p></div>
+      </button>
+    </div>
+  </section>
+
+  <section id="process" class="block">
+    <h2>Как мы работаем</h2>
+    <ol class="steps">
+      <li><b>Знакомство</b><p>Вы рассказываете о задаче, я отвечаю, как её лучше решить, и называю срок и цену.</p></li>
+      <li><b>Дизайн</b><p>Показываю макет главной страницы. Правим, пока вам не понравится.</p></li>
+      <li><b>Разработка</b><p>Верстаю и подключаю формы. Вы видите результат на тестовой ссылке.</p></li>
+      <li><b>Запуск</b><p>Размещаю сайт на вашем домене и объясняю, как им пользоваться.</p></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="block contact">
+    <h2>Расскажите о проекте</h2>
+    <p class="lead">Ответ в течение дня. Первая консультация бесплатная.</p>
+    <a class="mail magnetic" href="mailto:Daniilrazinkin@yahoo.com">Daniilrazinkin@yahoo.com</a>
+    <div class="links">
+      <a href="https://t.me/d_razinkin">Telegram</a>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span>   
+  DR Web</footer>
+<script src="script.js"></script>
+</body>
+</html>
